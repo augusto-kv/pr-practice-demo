@@ -1,6 +1,6 @@
 # CO2 Calculator
 
-A tiny Python utility to calcualte estimated CO2 emissions from electricity usage.
+A tiny Python utility to calculate estimated CO2 emissions from electricity usage.
 
 ## Usage
 
